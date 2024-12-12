@@ -4,7 +4,7 @@
 
 ***
 
-### Installing EspnNbaFantasyAnalyzer
+### Installing ENFA
 
 Run the following command to install ENFA dependencies.
 
@@ -15,13 +15,15 @@ python3 -m pip install pandas gspread gspread-formatting espn-api simple-term-me
 Required [Google gspread setup](https://docs.gspread.org/en/latest/oauth2.html) to allow pushing to Google Sheet.
 
 
-To install, run:
+To install ENFA, run:
 
 ```
 git clone https://github.com/martincham/espn-nba-fantasy-analyzer
 ```
 
 This will copy the espn-nba-fantasy-analyzer folder into your current directory.
+
+### Setting Up
 
 You first need your league ID from url: 
 
