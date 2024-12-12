@@ -1,5 +1,5 @@
 | Setting         | Description                                                                                 | Type |
-| --------------- | ------------------------------------------------------------------------------------------- |------------------|
+| --------------- | ------------------------------------------------------------------------------------------- |---------------------|
 | SWID            | ESPN credential **Keep Private.** See link below.  In quotes.                    | In quotes. |
 | epsn_s2         | ESPN credential **Keep Private.** See link below. In quotes.                   |  In quotes. |
 | leagueID        | Identifies your fantasy league                                                              | Number |
