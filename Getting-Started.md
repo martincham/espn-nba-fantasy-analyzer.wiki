@@ -1,5 +1,6 @@
 ### Installing Python
 
+[Install python according to your OS.](https://wiki.python.org/moin/BeginnersGuide/Download)
 
 ### Installing EspnNbaFantasyAnalyzer
 
