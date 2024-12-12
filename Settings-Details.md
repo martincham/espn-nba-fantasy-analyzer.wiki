@@ -8,7 +8,7 @@
 | googleSheet     | Exact name of the Google Sheet you want to send data to                                                 | String |
 | categories      | The list of stats your league uses. Defaults to normal 9 cats. | String List
 | ignoredStats    | Stats to leave out (punt) from player rating, eg: if your team is not optimizing for REB or TO       | String List |
-| rosterPositions | Set to your team positions (not including Bench) Defaults to default settings.                                                                     | String List |
+| rosterPositions | Set to your team positions (not including Bench). Defaults to default settings.                                                                     | String List |
 | ignorePlayers   | Set to number of add/drops a week. Affects remaining value calculation.                                                            | Number |
 | maxPlayers      | Number of roster positions, will be deprecated soon.                                                            | Number |
 
