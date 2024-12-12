@@ -10,7 +10,7 @@
 | ignoredStats    | Stats to leave out (punt) from player rating, eg: if your team is not optimizing for REB or TO       | String List |
 | rosterPositions | Set to your team positions (not including Bench). Defaults to default settings.                                                                     | String List |
 | ignorePlayers   | Set to number of add/drops a week. Affects remaining value calculation.                                                            | Number |
-| maxPlayers      | Number of roster positions, will be deprecated soon.                                                            | Number |
+| dailyPlayers      | Number of roster slots, will be deprecated soon.                                                            | Number |
 
 SWID and espn_s2 required for private leagues, ([finding SWID and espn_s2](https://github.com/cwendt94/espn-api/discussions/150)), league_id is required for all leagues. Your team number is required to calculate remaining value.
 
