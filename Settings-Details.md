@@ -1,6 +1,6 @@
-| Setting         | Description                                                                                 |
-| --------------- | ------------------------------------------------------------------------------------------- |
-| SWID            | ESPN credential **Keep Private.** See link below.  In quotes.                                                        | In quotes. |
+| Setting         | Description                                                                                 | Type |
+| --------------- | ------------------------------------------------------------------------------------------- |--------------|
+| SWID            | ESPN credential **Keep Private.** See link below.  In quotes.                    | In quotes. |
 | epsn_s2         | ESPN credential **Keep Private.** See link below. In quotes.                                                     |
 | leagueID        | Identifies your fantasy league                                                              |
 | seasonID       |  Year. ex: 24-25 = 2025
