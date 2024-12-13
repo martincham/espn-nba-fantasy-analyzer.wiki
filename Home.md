@@ -1,12 +1,12 @@
 ### Getting Started with ESPN NBA Fantasy Analyzer
 
-### Installing Python
+## Installing Python
 
 [Install Python 3 according to your OS.](https://wiki.python.org/moin/BeginnersGuide/Download). macOS comes with (deprecated) Python 2 installed. Install the current version of Python for ENFA.
 
 ***
 
-### Installing ENFA
+## Installing ENFA
 
 Run the following command to install ENFA dependencies.
 
@@ -25,7 +25,7 @@ git clone https://github.com/martincham/espn-nba-fantasy-analyzer
 
 This will copy the espn-nba-fantasy-analyzer folder into your current directory.
 
-### Setting Up
+## Setting Up
 
 You first need your league ID from url: 
 
