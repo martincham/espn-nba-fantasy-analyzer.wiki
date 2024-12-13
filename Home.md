@@ -14,7 +14,7 @@ Run the following command to install ENFA dependencies.
 python3 -m pip install pandas gspread gspread-formatting espn-api simple-term-menu
 ```
 
-Required [Google gspread setup](https://docs.gspread.org/en/latest/oauth2.html) to allow pushing to Google Sheet. Do both **"Enable API Access for a Project"** and **"For Bots: Using Service Account"*.
+Required [Google gspread setup](https://docs.gspread.org/en/latest/oauth2.html) to allow pushing to Google Sheet. Do both **"Enable API Access for a Project"** and **"For Bots: Using Service Account"**.
 
 
 To install ENFA, run:
