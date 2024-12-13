@@ -1,3 +1,5 @@
+### Getting Started with **E**SPN **N**BA **F**antasy **A**nalyzer
+
 ### Installing Python
 
 [Install Python 3 according to your OS.](https://wiki.python.org/moin/BeginnersGuide/Download). macOS comes with (deprecated) Python 2 installed. Install the current version of Python for ENFA.
