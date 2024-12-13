@@ -27,6 +27,12 @@ This will copy the espn-nba-fantasy-analyzer folder into your current directory.
 
 ## Setting Up
 
+Inside your espn-nba-fantasy-analyzer folder run
+
+```
+python3 main.py
+```
+
 You first need your league ID from url: 
 
 <img width="449" alt="Screenshot 2024-12-11 at 11 25 52 PM" src="https://github.com/user-attachments/assets/16fcd081-13ad-4066-b163-b1ff19c72d57" />
