@@ -1,4 +1,4 @@
-### Getting Started with **E**SPN **N**BA **F**antasy **A**nalyzer
+### Getting Started with **_E_**SPN **_N_**BA **_F_**antasy **_A_**nalyzer
 
 ### Installing Python
 
