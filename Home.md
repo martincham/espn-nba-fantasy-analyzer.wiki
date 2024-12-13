@@ -1,4 +1,4 @@
-### Getting Started with _E_SPN _N_BA _F_antasy _A_nalyzer
+### Getting Started with ESPN NBA Fantasy Analyzer
 
 ### Installing Python
 
