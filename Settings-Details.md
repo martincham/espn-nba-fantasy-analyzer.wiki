@@ -1,7 +1,7 @@
 | Setting         | Description                                                                                 |    Type    |
 | --------------- | ------------------------------------------------------------------------------------------- |---------------------|
-| SWID            | ESPN credential **Keep Private.** See link below.  In quotes.                    | String |
-| epsn_s2         | ESPN credential **Keep Private.** See link below. In quotes.                   |  String |
+| SWID            | ESPN credential **Keep Private.** See link below.                     | String |
+| epsn_s2         | ESPN credential **Keep Private.** See link below.                  |  String |
 | leagueID        | Identifies your fantasy league                                                              | Number |
 | seasonID       |  Year. ex: 24-25 = 2025      | Number | 
 | teamNumber      | Necessary for remaining value calculation. Find on ESPN League->Members               | Number |
