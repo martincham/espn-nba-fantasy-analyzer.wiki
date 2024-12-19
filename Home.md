@@ -1,5 +1,5 @@
 # Getting Started with ESPN NBA Fantasy Analyzer
-### [**Video setup](https://www.youtube.com/watch?v=rRVzx607mJM)
+ [**Video setup](https://www.youtube.com/watch?v=rRVzx607mJM)
 
 ## Installing Python
 
