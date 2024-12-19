@@ -14,4 +14,8 @@
 
 SWID and espn_s2 required for private leagues, ([finding SWID and espn_s2](https://github.com/cwendt94/espn-api/discussions/150)), league_id is required for all leagues. Your team number is required to calculate remaining value.
 
-"categories" does not yet support percentage based stats like FG%. Stats like TO and GP can behave weirdly too, so they should be in "ignoredStats".
+## Categories
+
+You must use the category-code from League->Settings page.
+<img width="194" alt="Screenshot 2024-12-19 at 2 22 53 PM" src="https://github.com/user-attachments/assets/7ccb5012-ef11-4a30-ae85-d964189241fd" />
+
