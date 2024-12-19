@@ -16,7 +16,7 @@ SWID and espn_s2 required for private leagues, ([finding SWID and espn_s2](https
 
 ## Categories
 
-You must use the category-code from League->Settings page.
+You must use the category-code from League->Settings page. _("FG%", "TO", etc.)_
 
 <img width="194" alt="Screenshot 2024-12-19 at 2 22 53 PM" src="https://github.com/user-attachments/assets/7ccb5012-ef11-4a30-ae85-d964189241fd" />
 
